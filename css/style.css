@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+
+body {
+    margin: 0;
+    font-family: 'Tajawal', sans-serif;
+    background-color: rgb(255, 253, 231);
+    color: rgb(27, 46, 75);
+    transition: background-color 0.3s ease;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+
+nav {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 200px;
+    padding-top: 100px;
+    background-color: #fffde7;
+    border-right: 3px solid #b71c1c;
+}
+
+body.dark-mode nav {
+    background-color: #1c1c1c;
+    border-color: #444;
+}
+
+nav a {
+    display: block;
+    margin: 10px;
+    color: #b71c1c;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: #388e3c;
+    color: #fff;
+}
+
+main {
+    margin-left: 220px;
+    padding: 40px;
+}
+
+
+button {
+    background-color: #388e3c;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #fdd835;
+    color: #000;
+}
+
+IMG{
+    width: 100px;height: 100px;
+}
+
+.IMG{
+    width: 140px;height: 140px;
+}
+
+
+.price{
+    color:green;
+    font-weight: bold;
+    font-size: large;
+}
